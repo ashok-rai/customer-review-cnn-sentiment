@@ -1,0 +1,4 @@
+model_a,model_b,metric,mean_diff_pp,sd_diff_pp,wins,n_pairs,ttest_p,wilcoxon_p
+mr_finetune,cnn_rand,accuracy,0.5835543766578244,2.5744478638834813,2,5,0.6389218110004151,0.9375
+mr_finetune,cnn_rand,f1_macro,1.1869368215306997,3.704395904767546,2,5,0.5133090952231265,0.8125
+mr_finetune,cnn_rand,negative_recall,4.963503649635039,10.620375247513461,3,5,0.3549963308935419,0.4375

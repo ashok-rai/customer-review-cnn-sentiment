@@ -1,0 +1,20 @@
+experiment_family,model,accuracy_mean_pct,accuracy_sd_pct,f1_macro_mean_pct,f1_macro_sd_pct,neg_recall_mean_pct,neg_recall_sd_pct,n_folds,paper_accuracy_pct,evaluation_protocol,source_artifact
+baseline_reproduction,nbsvm,80.158,2.033,76.685,2.459,,,10,81.8,stratified 10-fold CV; one run per fold,results/cr_baseline_cv.csv
+baseline_reproduction,tfidf_logreg,78.485,1.767,73.938,2.364,,,10,,stratified 10-fold CV; one run per fold,results/cr_baseline_cv.csv
+cnn_rand_reproduction,cnn_rand,79.097,1.32,76.758,1.559,,,10,79.8,stratified 10-fold CV; one CNN run per fold,results/cr_cnn_rand_cv.csv
+mr_to_cr_zero_shot_transfer,cnn_rand,63.897,1.459,63.588,1.402,,,10,,train on all MR; evaluate on the same 10 CR test folds; CNN seeds 0-2 averaged per fold,results/cr_transfer_mr.csv
+mr_to_cr_zero_shot_transfer,nbsvm,62.816,1.313,62.691,1.327,,,10,,train on all MR; evaluate on the same 10 CR test folds; CNN seeds 0-2 averaged per fold,results/cr_transfer_mr.csv
+mr_to_cr_zero_shot_transfer,tfidf_logreg,63.905,1.604,63.746,1.596,,,10,,train on all MR; evaluate on the same 10 CR test folds; CNN seeds 0-2 averaged per fold,results/cr_transfer_mr.csv
+word2vec_reproduction,cnn_nonstatic,83.215,1.462,81.709,1.705,75.729,3.531,10,84.3,stratified 10-fold CV; seeds 0-2 averaged per fold,results/cr_word2vec_cv.csv + CNN-rand rows from results/cr_ablation_cv.csv
+word2vec_reproduction,cnn_rand,79.14,1.937,76.79,2.244,65.924,4.998,10,79.8,stratified 10-fold CV; seeds 0-2 averaged per fold,results/cr_word2vec_cv.csv + CNN-rand rows from results/cr_ablation_cv.csv
+word2vec_reproduction,cnn_static,82.781,1.462,81.129,1.674,74.049,4.369,10,84.7,stratified 10-fold CV; seeds 0-2 averaged per fold,results/cr_word2vec_cv.csv + CNN-rand rows from results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,cnn_mr_finetune,80.513,1.706,78.683,1.852,70.788,2.92,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,cnn_mr_finetune_oversample,80.69,1.412,78.874,1.576,71.102,3.397,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,cnn_rand,79.14,1.937,76.79,2.244,65.924,4.998,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,cnn_rand_classweight,79.096,2.01,76.876,2.503,67.094,6.24,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,cnn_rand_oversample,79.309,2.267,77.203,2.339,67.782,3.319,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,nbsvm,80.158,2.033,76.685,2.459,57.429,3.873,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,nbsvm_balanced,81.221,2.13,78.544,2.488,63.437,4.139,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,tfidf_logreg,78.485,1.767,73.938,2.364,50.763,3.822,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+transfer_and_imbalance_ablation,tfidf_logreg_balanced,79.76,2.218,78.482,2.335,76.481,3.922,10,,stratified 10-fold CV; CNN seeds 0-2 averaged per fold; linear models one run per fold,results/cr_ablation_cv.csv
+reference_floor,majority_floor,63.75,,38.929,,0.0,,10,,always predict the positive class on each CR test fold,results/cr_ablation_summary.csv
