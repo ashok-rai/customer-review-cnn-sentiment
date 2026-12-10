@@ -1,0 +1,27 @@
+name: Validate artifacts
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-check.txt
+
+      - name: Install lightweight validation dependencies
+        run: python -m pip install -r requirements-check.txt
+
+      - name: Validate committed experiment artifacts
+        run: python scripts/validate_results.py
+
+      - name: Smoke-test table printing
+        run: python scripts/print_tables.py > /tmp/customer_review_tables.txt

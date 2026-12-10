@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Customer-Review Sentiment Classification with CNNs"
+authors:
+  - family-names: Rai
+    given-names: Ashok
+date-released: 2026-12-10
+version: 1.0.0
+license: MIT
+url: "https://github.com/ashok-rai/customer-review-cnn-sentiment"
+repository-code: "https://github.com/ashok-rai/customer-review-cnn-sentiment"
+keywords:
+  - sentiment analysis
+  - convolutional neural networks
+  - natural language processing
+  - transfer learning
+  - reproducible research
