@@ -1,0 +1,10 @@
+{
+  "model": "improved",
+  "seed": 4,
+  "test_split": "StratifiedKFold(10, shuffle, seed 42) fold 0",
+  "n_test": 377,
+  "dev_accuracy": 0.8466076696165191,
+  "test_accuracy": 0.7851458885941645,
+  "test_f1_macro": 0.7561507318592339,
+  "test_neg_recall": 0.6058394160583942
+}
